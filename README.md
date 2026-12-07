@@ -4,6 +4,8 @@ Say **"run my pipeline sweep"** after your last call and Claude reads your busin
 
 **[⬇️ Download pipeline-sweep.zip](https://github.com/shannonmcgivney/pipeline-sweep/releases/latest/download/pipeline-sweep.zip)**
 
+Use this link, not GitHub's green Code button, which zips the whole repo instead of just the skill.
+
 Most small businesses don't lose deals because the offer is wrong. They lose them because a follow-up slipped, a promised quote never went out, or the CRM is two weeks behind what happened in the inbox. This skill does the admin half of selling every day. It never sends anything: you review the drafts and hit send.
 
 ## What it does
