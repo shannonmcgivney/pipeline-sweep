@@ -1,7 +1,19 @@
 {
   "name": "pipeline-sweep",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "End-of-day sales pipeline sweep: email and meeting transcripts into your CRM, follow-up drafts, first drafts of promised proposals, and a short summary. Never sends anything.",
-  "author": { "name": "McGivney Media", "email": "shannon@mcgivneymedia.com" },
-  "keywords": ["crm", "sales-pipeline", "follow-up", "gmail", "notion", "meetings", "automation", "small-business"]
+  "author": {
+    "name": "McGivney Media",
+    "email": "shannon@mcgivneymedia.com"
+  },
+  "keywords": [
+    "crm",
+    "sales-pipeline",
+    "follow-up",
+    "gmail",
+    "notion",
+    "meetings",
+    "automation",
+    "small-business"
+  ]
 }

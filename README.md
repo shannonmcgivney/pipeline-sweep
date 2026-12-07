@@ -13,12 +13,13 @@ Most small businesses don't lose deals because the offer is wrong. They lose the
 | Step | What happens |
 |---|---|
 | **0. Setup** | First run only: finds your inbox, CRM, meeting tool and booking link on its own, asks about what's missing (five questions at most), and saves a config file. |
-| **1. Email** | Reads Inbox and Sent since the last run. Replies, booked meetings, intros, quotes and declines become dated notes on the right CRM record, with stage, next action and follow-up date updated. |
-| **2. Meetings** | Reads the full transcript of each external meeting. Records where the deal stands, next steps by owner, new names and new leads. |
-| **3. Follow-ups** | Saves a thank-you and next-steps draft after each meeting, plus a short nudge on threads that went quiet past their follow-up date. Drafts only, capped per run. |
-| **4. Promised work** | Starts a first draft of any proposal, quote or one-pager you promised, built from your own offers and past proposals. Unknown prices become `[YOU: price]` placeholders. |
-| **5. To-dos** | Optional: one follow-up task per deal in Todoist, Asana or similar, due on the follow-up date, with no duplicates. |
-| **6. Summary** | Ready to send, drafts to review, pipeline changes, your to-dos, what's coming up, and anything that needs a reconnect. |
+| **1. Finished to-dos** | Optional: reads the follow-up and review tasks you checked off since the last run and notes each one on its CRM record, so the sweep doesn't nudge someone you already reached or reopen a task you finished. |
+| **2. Email** | Reads Inbox and Sent since the last run. Replies, booked meetings, intros, quotes and declines become dated notes on the right CRM record, with stage, next action and follow-up date updated. |
+| **3. Meetings** | Reads the full transcript of each external meeting. Records where the deal stands, next steps by owner, new names and new leads. |
+| **4. Follow-ups** | Saves a thank-you and next-steps draft after each meeting, plus a short nudge on threads that went quiet past their follow-up date. Drafts only, capped per run. |
+| **5. Promised work** | Starts a first draft of any proposal, quote or one-pager you promised, built from your own offers and past proposals. Unknown prices become `[YOU: price]` placeholders. |
+| **6. To-dos** | Optional: one follow-up task per deal in Todoist, Asana or similar, due on the follow-up date, with no duplicates and none reopened. |
+| **7. Summary** | Ready to send, drafts to review, pipeline changes (including the to-dos it read back), your to-dos, what's coming up, and anything that needs a reconnect. |
 
 ## What you need
 
